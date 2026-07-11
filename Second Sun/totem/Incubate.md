@@ -1,1 +1,0 @@
-Personal problems (productivity, planning, designing, crafting, etc.) require 95% incubation and 5% thinking. Most problems take 5 min to solve during the right time. So either solve it or postpone it. [So by this reasoning, focus on doing actual work]

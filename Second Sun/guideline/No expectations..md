@@ -1,3 +1,0 @@
-The universe...
-- doesn't owe you anything, even the bare necessities.
-- doesn't care about you.

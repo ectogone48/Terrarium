@@ -1,3 +1,0 @@
-- Try to recognise the exact emotion behind their action.
-	- Use that to kickstart [[Empathy|empathy]].
-		- Use all of this to empty yourself of ego and letting [[Compassion|compassion]] seep into you.

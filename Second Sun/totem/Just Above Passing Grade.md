@@ -1,1 +1,0 @@
-Do a task until you get 65% value out of its expected outcome.

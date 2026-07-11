@@ -1,1 +1,0 @@
-You've been in this situation many times before. And you've passed this hurdle with ease. You just forgot about it. Be confident.

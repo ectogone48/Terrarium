@@ -1,1 +1,0 @@
-Staying silent always in order to leverage a better position in the future

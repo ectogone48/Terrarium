@@ -1,4 +1,0 @@
-> Do you see a fly? Think about the millions of flies that flew past you in your lifetime already, that you never noticed because you weren’t looking. Do you hear the wind? Think about where this air comes from, how many times it has travelled around the world, how long it has existed, predating our existence here on this planet. Do you feel a part of your body you hadn’t noticed before? An ache, itch or just simple awareness of …say your left leg’s calf muscle. Feel other muscles and parts of your body and marvel at this biological structure that is magnificent and beautiful. Think about this vessel you occupy, how your thoughts are intertwined with it, and how you are now aware of your body's mind and its separate existence.
-
-### Related to
-[[Privilege]] 

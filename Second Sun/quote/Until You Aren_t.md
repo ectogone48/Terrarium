@@ -1,1 +1,0 @@
-> You are alive, and not for long. Don’t waste any of it “coasting” through [[Time|time]] due to a lack of effort on your part.

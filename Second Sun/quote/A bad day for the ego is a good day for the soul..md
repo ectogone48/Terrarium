@@ -1,5 +1,0 @@
-
-
-### Related to
-[[Humility]] 
-
