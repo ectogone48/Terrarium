@@ -1,0 +1,1 @@
+Not reacting to the instantaneously flawed present self in order to meet the averagely better future self of interlocutor

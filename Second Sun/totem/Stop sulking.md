@@ -1,0 +1,3 @@
+You haven't committed a crime. Relax! Everyone makes mistakes. And not everyone is going to like you anyway.
+Plus, you'll get plenty of opportunities and similar situations to be better than you were yesterday. AND you'll be improving and act better in those situations whether you want it or not.
+Your mistakes are always going to travel with you for life. So instead of punishing yourself, be grateful that you can improve.

@@ -1,0 +1,2 @@
+Our subconscious mind is recording reality in the background. It sees patterns and then lets the conscious mind become aware of them. This process creates our intuition.
+That's why it's important to notice things and write it down.

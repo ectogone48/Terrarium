@@ -1,0 +1,53 @@
+{
+  "savedFeeds": {
+    "The TED Interview": {
+      "title": "The TED Interview",
+      "url": "https://feeds.acast.com/public/shows/67045b43aa9d704b1e952e88",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/06/9f/25/069f2595-7c4c-c0f3-bba4-7fbc0a8743e6/mza_12146987676499761547.png/100x100bb.jpg",
+      "collectionId": 1437306870
+    }
+  },
+  "podNotes": {},
+  "defaultPlaybackRate": 1,
+  "playedEpisodes": {},
+  "favorites": {
+    "icon": "lucide-star",
+    "name": "Favorites",
+    "shouldEpisodeRemoveAfterPlay": false,
+    "shouldRepeat": false,
+    "episodes": []
+  },
+  "queue": {
+    "icon": "list-ordered",
+    "name": "Queue",
+    "shouldEpisodeRemoveAfterPlay": true,
+    "shouldRepeat": false,
+    "episodes": []
+  },
+  "playlists": {},
+  "skipBackwardLength": 5,
+  "skipForwardLength": 5,
+  "timestamp": {
+    "template": "- {{time}} "
+  },
+  "note": {
+    "path": "",
+    "template": ""
+  },
+  "download": {
+    "path": ""
+  },
+  "downloadedEpisodes": {},
+  "localFiles": {
+    "icon": "folder",
+    "name": "Local Files",
+    "shouldEpisodeRemoveAfterPlay": false,
+    "shouldRepeat": false,
+    "episodes": []
+  },
+  "openAIApiKey": "",
+  "transcript": {
+    "path": "transcripts/{{podcast}}/{{title}}.md",
+    "template": "# {{title}}\n\nPodcast: {{podcast}}\nDate: {{date}}\n\n{{transcript}}"
+  }
+}

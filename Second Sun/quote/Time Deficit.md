@@ -1,0 +1,1 @@
+> One day you will wake up and there won’t be any more [[Time|time]] to do the things you’ve always wanted. Do it now.

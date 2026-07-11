@@ -1,0 +1,2 @@
+- Find commonalities to prosper together instead of differences to clash with each other
+- Focus on those dimensions where you get to agree and enjoy the same things ([[Privilege]])

@@ -1,0 +1,187 @@
+{
+  "main": {
+    "id": "496c34dfd12f54ff",
+    "type": "split",
+    "children": [
+      {
+        "id": "e20d0fa051cf819b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "cc0380f38e937916",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "d1b2ab5b08fa087f",
+    "type": "mobile-drawer",
+    "children": [
+      {
+        "id": "0f8dd2f02230dd33",
+        "type": "leaf",
+        "state": {
+          "type": "file-explorer",
+          "state": {
+            "sortOrder": "alphabetical"
+          },
+          "icon": "lucide-folder-closed",
+          "title": "Files"
+        }
+      },
+      {
+        "id": "aa4ed8a3fe5dd602",
+        "type": "leaf",
+        "state": {
+          "type": "search",
+          "state": {
+            "query": "",
+            "matchingCase": false,
+            "explainSearch": false,
+            "collapseAll": false,
+            "extraContext": false,
+            "sortOrder": "alphabetical"
+          },
+          "icon": "lucide-search",
+          "title": "Search"
+        }
+      },
+      {
+        "id": "b50c0d386fc8dd59",
+        "type": "leaf",
+        "state": {
+          "type": "tag",
+          "state": {
+            "sortOrder": "frequency",
+            "useHierarchy": true
+          },
+          "icon": "lucide-tags",
+          "title": "Tags"
+        }
+      },
+      {
+        "id": "b6ce1ac41ba0ac7b",
+        "type": "leaf",
+        "state": {
+          "type": "all-properties",
+          "state": {
+            "sortOrder": "frequency",
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-archive",
+          "title": "All properties"
+        }
+      },
+      {
+        "id": "df4f0981578c4f5b",
+        "type": "leaf",
+        "state": {
+          "type": "bookmarks",
+          "state": {},
+          "icon": "lucide-bookmark",
+          "title": "Bookmarks"
+        }
+      }
+    ],
+    "currentTab": 0
+  },
+  "right": {
+    "id": "19536a2a19773321",
+    "type": "mobile-drawer",
+    "children": [
+      {
+        "id": "354e864a00b76789",
+        "type": "leaf",
+        "state": {
+          "type": "backlink",
+          "state": {
+            "collapseAll": false,
+            "extraContext": false,
+            "sortOrder": "alphabetical",
+            "showSearch": false,
+            "searchQuery": "",
+            "backlinkCollapsed": false,
+            "unlinkedCollapsed": true
+          },
+          "icon": "links-coming-in",
+          "title": "Backlinks"
+        }
+      },
+      {
+        "id": "01924c57fb458046",
+        "type": "leaf",
+        "state": {
+          "type": "outgoing-link",
+          "state": {
+            "linksCollapsed": false,
+            "unlinkedCollapsed": true
+          },
+          "icon": "links-going-out",
+          "title": "Outgoing links"
+        }
+      },
+      {
+        "id": "88baffe17df94a2f",
+        "type": "leaf",
+        "state": {
+          "type": "outline",
+          "state": {},
+          "icon": "lucide-list",
+          "title": "Outline"
+        }
+      },
+      {
+        "id": "1361c687488e1065",
+        "type": "leaf",
+        "state": {
+          "type": "calendar",
+          "state": {},
+          "icon": "calendar-with-checkmark",
+          "title": "Calendar"
+        }
+      }
+    ],
+    "currentTab": 0
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "daily-notes:Open today's daily note": false,
+      "quickadd:QuickAdd": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "templater-obsidian:Templater": false,
+      "crossbow:Crossbow": false,
+      "omnisearch:Omnisearch": false
+    }
+  },
+  "active": "cc0380f38e937916",
+  "lastOpenFiles": [
+    "Perfectionism - Ali Abdaal.md",
+    "Iterative Cycles over Perfect Stages.md",
+    "Guru vs Guide.md",
+    "Fixation on Time Management - Abbie J. Shipp.md",
+    "Work-Life Rubber-Glass Balls - Anna Baluch.md",
+    "MOC - Articles or Newsletters.md",
+    "MOC - Articles about Writing.md",
+    "DB - All Articles.md",
+    "000.md",
+    "Time Management - Erich C. Dierdorff.md",
+    "Anki-fy Everything - M Nielsen.md",
+    "Throw away your phone - Shwetabh Gangwar.md",
+    "Keeping Readers Hooked - D B Clear.md",
+    "Templates/New Article notes template.md"
+  ]
+}

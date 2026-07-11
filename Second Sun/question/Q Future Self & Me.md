@@ -1,0 +1,1 @@
+ > Would my future self be proud my current actions?

@@ -1,0 +1,1 @@
+In case of a triggering event (or even in general,) rescue the message stuck somewhere inside the outflow of emotions.
