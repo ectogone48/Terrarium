@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "6bcfc2ab4e9dbfb4",
+        "id": "40234fe6f10151e2",
         "type": "tabs",
         "children": [
           {
-            "id": "ca2f5147a792662c",
+            "id": "f8c55939f700c143",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -37,7 +37,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "byCreatedTime",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "Files"
@@ -68,26 +70,6 @@
               "state": {},
               "icon": "lucide-bookmark",
               "title": "Bookmarks"
-            }
-          },
-          {
-            "id": "a1a177234a118962",
-            "type": "leaf",
-            "state": {
-              "type": "surfing-tab-tree",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "Plugin no longer active"
-            }
-          },
-          {
-            "id": "82ef07df2f19a25e",
-            "type": "leaf",
-            "state": {
-              "type": "surfing-tab-tree",
-              "state": {},
-              "icon": "chrome",
-              "title": "Surfing Tab Tree"
             }
           }
         ]
@@ -137,7 +119,7 @@
                 }
               },
               "icon": "lucide-git-fork",
-              "title": "Graph view"
+              "title": "Local graph"
             }
           },
           {
@@ -242,14 +224,15 @@
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
       "templater-obsidian:Templater": false,
-      "omnisearch:Omnisearch": false,
       "obsidian-excalidraw-plugin:New drawing": false,
       "quickadd:QuickAdd": false,
       "local-backup:Run local backup": false
     }
   },
-  "active": "bda17b103e82bdd2",
+  "active": "f8c55939f700c143",
   "lastOpenFiles": [
+    "How Hopelessness makes your life better.md",
+    "Reference Notes/Books - Nonfiction/Your Duality Within - A. Silva.md",
     "Second Sun/12FP - Core.md",
     "Second Sun/fundamental/Time.md",
     "Second Sun/fundamental/Privilege.md",
@@ -274,8 +257,6 @@
     "Second Sun/guideline/100 from 1.md",
     "Second Sun/jots/Untitled 1.md",
     "Second Sun/quote/Until You Aren_t.md",
-    "Second Sun/quote/Time Deficit.md",
-    "Second Sun/quote/The Journey is more important than the Destination.md",
     "Second Sun/UNSORTED MEDIA/Screenshot_20250317-003739.png",
     "Second Sun/UNSORTED MEDIA/Screenshot_20250515-105608.png",
     "Second Sun/UNSORTED MEDIA/backwards law alan watts.jpg",

@@ -7,5 +7,6 @@
   "nativeMenus": false,
   "baseFontSize": 15,
   "interfaceFontFamily": "",
-  "textFontFamily": ""
+  "textFontFamily": "",
+  "showRibbon": true
 }

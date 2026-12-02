@@ -29,6 +29,8 @@
     "excalidraw-embed-md": "checkbox",
     "topic": "multitext",
     "sub-genre": "multitext",
-    "excalidraw-export-internal-links": "checkbox"
+    "excalidraw-export-internal-links": "checkbox",
+    "excalidraw-anchors": "multitext",
+    "excalidraw-thumbnail": "text"
   }
 }
